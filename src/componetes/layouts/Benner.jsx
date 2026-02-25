@@ -3,7 +3,7 @@ import Container from '../Container'
 import Flex from '../Flex'
 import Images from '../Images'
 import Buttons from '../Buttons'
-import BennerImg from '/src/assets/bennerimg.png'
+import BennerImg from '/src/assets/bennerImg.png'
 import { HiArrowNarrowRight } from "react-icons/hi";
 
 
