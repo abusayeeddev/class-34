@@ -1,6 +1,6 @@
 import React from "react";
 import Images from "./Images";
-import logoimg from "/src/assets/logo.png";
+import Logoimg from "/src/assets/Logo.png";
 import Buttons from "./Buttons";
 import Flex from "./Flex";
 
@@ -9,7 +9,7 @@ function Heading() {
     <div className={`w-330 mx-auto  h-20 py-2.5`}>
       <Flex className={`justify-between`}>
         <div className="w-[30%]">
-          <Images imgsrc={logoimg} />
+          <Images imgsrc={Logoimg} />
         </div>
         <div className="">
             <ul className='flex gap-6 justify-center text-[18px]  '>
